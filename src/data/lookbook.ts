@@ -8,6 +8,7 @@ export interface LookbookItem {
   dimensions: string;
   caption: string;
   affiliateUrl?: string;
+  {
 export const lookbookItems: LookbookItem[] = [
   {
     id: "lb-1",
