@@ -55,7 +55,7 @@ export function Footer() {
             &copy; {new Date().getFullYear()} Hound &amp; Whisker. All rights reserved.
           </p>
           <p className="text-xs text-ink-light">
-            Craft, comfort, and companion objects.
+           As an amazon associate I earn from qualifying purchases.
           </p>
         </div>
       </div>
