@@ -9,9 +9,10 @@ interface LightboxProps {
   src: string;
   alt: string;
   caption?: string;
+  affiliateUrl?: string;
 }
 
-export function Lightbox({ isOpen, onClose, src, alt, caption }: LightboxProps) {
+export function Lightbox({ isOpen, onClose, src, alt, caption, affiliateUrl }: LightboxProps) {
   useEffect(() => {
     if (isOpen) {
       document.body.style.overflow = 'hidden';
@@ -74,8 +75,19 @@ export function Lightbox({ isOpen, onClose, src, alt, caption }: LightboxProps) 
               >
                 <p className="text-paper/90 font-serif text-xl md:text-2xl max-w-2xl italic leading-relaxed drop-shadow-md">
                   {caption}
-                </p>
+         </p>
               </motion.div>
+            )}
+            {affiliateUrl && (
+              <a
+                href={affiliateUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={(e) => e.stopPropagation()}
+                className="mt-5 inline-flex items-center justify-center rounded-sm bg-paper px-5 py-2.5 text-xs font-semibold tracking-wider uppercase text-ink hover:bg-paper/90 transition-colors"
+              >
+                Shop on Amazon
+              </a>
             )}
           </motion.div>
         </motion.div>
