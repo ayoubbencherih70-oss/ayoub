@@ -141,7 +141,7 @@ export function Lookbook() {
         onClose={() => setSelectedIndex(null)}
         src={selectedIndex !== null ? visibleItems[selectedIndex].src : ""}
         alt={selectedIndex !== null ? visibleItems[selectedIndex].alt : ""}
-        caption={selectedIndex !== null ? visibleItems[selectedIndex].caption : ""}
+        caption={selectedIndex !== null ? visibleItems[selectedIndex].caption : ""} affiliateUrl={selectedIndex !== null ? visibleItems[selectedIndex].affiliateUrl : undefined}
       />
     </div>
   );
