@@ -135,14 +135,14 @@ export function Lookbook() {
       </main>
 
       <Footer />
-
-      <Lightbox
-        isOpen={selectedIndex !== null}
-        onClose={() => setSelectedIndex(null)}
-        src={selectedIndex !== null ? visibleItems[selectedIndex].src : ""}
-        alt={selectedIndex !== null ? visibleItems[selectedIndex].alt : ""}
-        caption={selectedIndex !== null ? visibleItems[selectedIndex].caption : ""} affiliateUrl={selectedIndex !== null ? visibleItems[selectedIndex].affiliateUrl : undefined}
-      />
-    </div>
+<Lightbox
+          isOpen={selectedIndex !== null}
+          onClose={() => setSelectedIndex(null)}
+          src={selectedIndex !== null ? visibleItems[selectedIndex].src : ""}
+          alt={selectedIndex !== null ? visibleItems[selectedIndex].alt : ""}
+          caption={selectedIndex !== null ? visibleItems[selectedIndex].caption : ""}
+          affiliateUrl={selectedIndex !== null ? visibleItems[selectedIndex].affiliateUrl : undefined}
+        />
+      </div>
   );
 }
