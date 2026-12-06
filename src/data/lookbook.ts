@@ -7,9 +7,7 @@ export interface LookbookItem {
   material: string;
   dimensions: string;
   caption: string;
-  articleSlug: string;
-}
-
+  affiliateUrl?: string;
 export const lookbookItems: LookbookItem[] = [
   {
     id: "lb-1",
@@ -20,7 +18,8 @@ export const lookbookItems: LookbookItem[] = [
     material: "English Bridle Leather · Cast Brass",
     dimensions: "25 mm width · 34–42 cm neck",
     caption: "Hand-stitched chestnut bridle leather with sand-cast solid brass buckle after 18 months of daily walks.",
-    articleSlug: "bridle-leather-collars-and-solid-brass"
+      articleSlug: "bridle-leather-collars-and-solid-brass",
+    affiliateUrl: "https://link.amazon/B07vNgcup",
   },
   {
     id: "lb-2",
